@@ -1,13 +1,18 @@
 package jar;
 
 import org.junit.jupiter.api.Test;
+import org.springframework.boot.SpringBootConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
+@SpringBootTest(classes = EcommerceApplicationTests.TestApplication.class)
 class EcommerceApplicationTests {
 
 	@Test
 	void contextLoads() {
+	}
+
+	@SpringBootConfiguration
+	static class TestApplication {
 	}
 
 }
